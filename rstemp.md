@@ -1,1 +1,1 @@
-Welcome to the job wiki!
+Read 1-wire temperature and display on LCD.
