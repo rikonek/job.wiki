@@ -4,3 +4,6 @@ rstemp
   * [[Karta pamięci]]
   * [[Konfiguracja]]
   * [[GCC 6]]
+* [[Kompilacja własnego pakietu]]
+* [[1-wire]]
+* [[LCD]]
