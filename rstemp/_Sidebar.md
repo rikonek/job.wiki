@@ -1,3 +1,0 @@
-# RSTemp
-* [[Jeden]]
-  * [[Dwa]]
