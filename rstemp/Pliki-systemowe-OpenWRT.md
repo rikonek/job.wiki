@@ -1,8 +1,6 @@
-## Pliki systemowe OpenWRT
-
 Pliki można pobrać ze strony https://downloads.openwrt.org/releases/17.01.4/targets/omap/generic
 
-### Kompilacja ze źródeł
+# Kompilacja ze źródeł
 
 Zainstalować w systemie pakiety ze strony https://openwrt.org/docs/guide-developer/build-system/install-buildsystem
 
@@ -52,7 +50,7 @@ make defconfig
 
 
 
-### Aktualizacja źródeł
+# Aktualizacja źródeł
 
 ```
 git pull
