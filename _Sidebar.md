@@ -1,0 +1,2 @@
+rstemp
+* [[Przygotowanie i uruchomienie]]
