@@ -52,11 +52,7 @@ endef
 $(eval $(call BuildPackage,helloworld))
 ```
 
-Wykonujemy
-```
-make menuconfig
-```
-i zaznaczamy nasz pakiet.
+Wykonujemy ```make menuconfig``` i zaznaczamy nasz pakiet.
 
 Na koniec kompilujemy i robimy paczkę *.ipk:
 ```
@@ -66,7 +62,4 @@ make package/helloworld/compile
 make package/helloworld/install
 ```
 
-Gotowa paczka powinna zostać wygenerowana w folderze:
-```
-bin/packages/arm_cortex-a9_vfpv3/base
-```
+Gotowa paczka powinna zostać wygenerowana w folderze: ```bin/packages/arm_cortex-a9_vfpv3/base```
