@@ -1,2 +1,2 @@
 Projekty
-* [[rstemp]]
+* [[RSTemp|rstemp]]
