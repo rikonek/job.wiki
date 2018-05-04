@@ -25,13 +25,9 @@ LCD<br />Pin no	| LCD<br />Symbol	| LCD<br />Description							| BeagleBone Blac
 
 # Moduł dla Linuxa
 
-Pobrać i wykonać analogicznie do [[beagleboneblack:openwrt:kompilacja_wlasnego_pakietu|Kompilacja własnego pakietu]] (przed kompilacją zmienić przypisane porty GPIO):
+Pobrać ```https://github.com/hsm5xw/Linux-Device-Driver-for-Character-LCD-Kernel-Level``` i wykonać analogicznie do [[Kompilacja własnego pakietu]] (przed kompilacją zmienić przypisane porty GPIO).
 
-```
-https://github.com/hsm5xw/Linux-Device-Driver-for-Character-LCD-Kernel-Level
-```
-
-Jako makefile użyć
+Jako makefile użyć:
 
 ```
 include $(TOPDIR)/rules.mk
@@ -89,13 +85,10 @@ ifeq ($(MAKING_MODULES),1)
 endif
 ```
 
-```
-make menuconfig
-```
-
+Następnie skonfigurować ```make menuconfig```.
 Wpis powinien pojawić się w "Kernel modules".
 
-Skompilować
+Skompilować:
 
 ```
 make package/klcd/clean
@@ -104,8 +97,4 @@ make package/klcd/compile
 make package/klcd/install
 ```
 
-Oraz zainstalować
-
-```
-opkg install [nazwa_pakietu]
-```
+Zainstalować ```opkg install [nazwa_pakietu]```
