@@ -4,24 +4,24 @@ Wykorzystywany jest LCD HY-1602F6 (zgodny z Hitachi HD44780)
 
 Podłączyć wg schematu:
 
-^ LCD		^^^ BeagleBone Black ^^
-^ Pin no	^ Symbol	^ Description							^ Pin no	^ Symbol			^
-| 1		| VSS		| GND								|		| GND				|
-| 2		| VDD		| Power supply for logic (+ 5.0)				| P9_7		| SYS_5V			|
-| 3		| Vo		| Power supply for LCD (Contrast adjustment)			|		| SYS_5V + 10k potentiometer	|
-| 4		| RS		| Register selection (H:Data registor, L:Instruction registor)	| P8_8		| GPIO_67			|
-| 5		| R/W		| Read/write selection (H:Read, L:Write)			|		| GND				|
-| 6		| E		| Enable signal for chip					| P8_10		| GPIO_68			|
-| 7		| DB0		| Data bus line							| ---		| ---				|
-| 8		| DB1		| Data bus line							| ---		| ---				|
-| 9		| DB2		| Data bus line							| ---		| ---				|
-| 10		| DB3		| Data bus line							| ---		| ---				|
-| 11		| DB4		| Data bus line							| P8_18		| GPIO_65			|
-| 12		| DB5		| Data bus line							| P8_16		| GPIO_46			|
-| 13		| DB6		| Data bus line							| P8_14		| GPIO_26			|
-| 14		| DB7		| Data bus line							| P8_12		| GPIO_44			|
-| 15		| LEDA		| Power supply for backlight (+)				|		| SYS_5V			|
-| 16		| LEDK		| Power supply for backlight (-)				|		| GND				|
+LCD<br />Pin no	| LCD<br />Symbol	| LCD<br />Description							| BeagleBone Black<br />Pin no	| BeagleBone Black<br />Symbol
+--- | --- | --- | --- | ---
+1		| VSS		| GND								|		| GND
+2		| VDD		| Power supply for logic (+ 5.0)				| P9_7		| SYS_5V
+3		| Vo		| Power supply for LCD (Contrast adjustment)			|		| SYS_5V + 10k potentiometer
+4		| RS		| Register selection (H:Data registor, L:Instruction registor)	| P8_8		| GPIO_67
+5		| R/W		| Read/write selection (H:Read, L:Write)			|		| GND
+6		| E		| Enable signal for chip					| P8_10		| GPIO_68
+7		| DB0		| Data bus line							| ---		| ---
+8		| DB1		| Data bus line							| ---		| ---
+9		| DB2		| Data bus line							| ---		| ---
+10		| DB3		| Data bus line							| ---		| ---
+11		| DB4		| Data bus line							| P8_18		| GPIO_65
+12		| DB5		| Data bus line							| P8_16		| GPIO_46
+13		| DB6		| Data bus line							| P8_14		| GPIO_26
+14		| DB7		| Data bus line							| P8_12		| GPIO_44
+15		| LEDA		| Power supply for backlight (+)				|		| SYS_5V
+16		| LEDK		| Power supply for backlight (-)				|		| GND
 
 # Moduł dla Linuxa
 
