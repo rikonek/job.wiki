@@ -26,15 +26,13 @@ Ustawić:
     * <*> kmod-w1-master-gpio
     * <*> kmod-w1-slave-therm
 
-```
-make kernel_menuconfig
-```
+Skonfigurować kernela ```make kernel_menuconfig```
 
 Ustawić:
   * Device Drivers
     * <*> Dallas's 1-wire support
 
-W przypadku wykorzystywania 1-wire należy zrobić patch z sekcji [[beagleboneblack:openwrt:1wire#patch_1-wire_dla_openwrt|Patch 1-wire dla OpenWRT]]
+W przypadku wykorzystywania 1-wire należy zrobić patch z sekcji [[Patch 1-wire dla OpenWRT|1-wire#patch-1-wire-dla-openwrt]]
 
 ```
 make download
@@ -43,10 +41,7 @@ make V=99 -j3 (poziom błędów, ilość wątków)
 
 Całość zostanie skompilowana do folderu "bin/"
 
-Przywrócenie domyślnej konfiguracji
-```
-make defconfig
-```
+Jeżeli chcemy przywrócić domyślną konfigurację to wykonujemy ```make defconfig```
 
 
 
@@ -57,7 +52,7 @@ git pull
 make package/symlinks
 ```
 
-Opcjonalnie (nie używałem tego)
+Opcjonalnie
 ```
 ./scripts/feeds update -a
 ./scripts/feeds update packages luci
