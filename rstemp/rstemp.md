@@ -1,3 +1,4 @@
 Read 1-wire temperature and display on LCD on BeagleBone Black with OpenWRT.
 
-<img src="./rstemp.svg">
+# Circuit
+<img src="https://raw.githubusercontent.com/wiki/rikonek/job/rstemp/files/rstemp.svg?sanitize=true">
