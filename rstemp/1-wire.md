@@ -4,28 +4,18 @@ OpenWRT wymaga zainstalowania pakietów do obsługi 1-wire, które można pobra�
   * kmod-w1-gpio-custom
   * kmod-w1-slave-therm
 
-Zainstalować za pomocą polecenia
-```
-opkg install kmod-w1*
-```
+Zainstalować za pomocą polecenia ```opkg install kmod-w1*```
 
-Sprawdzić czy w systemie widoczna jest magistrala 1-wire
-```
-dmesg | grep wire
-```
-Zainicjalizować port GPIO_45 (lub inny)
-```
-insmod w1-gpio-custom bus0=0,45,0
-```
+Sprawdzić czy w systemie widoczna jest magistrala 1-wire ```dmesg | grep wire```
+
+Zainicjalizować port GPIO_45 (lub inny) ```insmod w1-gpio-custom bus0=0,45,0```
+
 Sprawdzić czy nie ma błędów
 ```
 dmesq | grep w1
 cat /sys/kernel/debug/gpio
 ```
-Odczytać wartości z urządzeń 1-wire można poprzez
-```
-cat /sys/bus/w1/drivers/w1_slave_driver/*/w1_slave
-```
+Odczytać wartości z urządzeń 1-wire można poprzez ```cat /sys/bus/w1/drivers/w1_slave_driver/*/w1_slave```
 
 W przypadku Beaglebone Black przy inicjalizacji 1-wire pojawiają się błędy:
   * w1-gpio w1-gpio.0: Failed to parse gpio property for data pin (-2)
@@ -37,10 +27,7 @@ Rozwiązaniem na to jest skompilowanie OpenWRT ze źródeł i modyfikacja plikó
 
 # Patch 1-wire dla OpenWRT
 
-W folderze ze źródłami OpenWRT znaleźć plik:
-```
-find . -name "w1-gpio.c"
-```
+W folderze ze źródłami OpenWRT znaleźć plik: ```find . -name "w1-gpio.c"```
 
 W rezultacie otrzymujemy następujące lokalizacje:
 ```
@@ -49,7 +36,7 @@ W rezultacie otrzymujemy następujące lokalizacje:
 ```
 
 Zmodyfikować:
-```
+```diff
 static int w1_gpio_probe_dt(struct platform_device *pdev)
 {
         struct w1_gpio_platform_data *pdata = dev_get_platdata(&pdev->dev);
