@@ -1,5 +1,3 @@
-# Używanie w projekcie
-
 Źródła programu trzymane są w folderze ```src/```
 
 1. Utworzyć konfigurację
@@ -49,7 +47,7 @@
     make distcheck
     ```
 
-## Definiowanie parametrów do konfiguracji
+# Definiowanie parametrów do konfiguracji
 
 ```./configure``` możemy wywoływać z różnymi parametrami, które skonfigurują nam odpowiednio funkcje w naszym programie. W tym celu w pliku ```configure.ac``` musimy zdefiniować sekcję
 ```diff
@@ -66,7 +64,7 @@ Dodanie powyższej sekcji i wywołanie ```./configure``` z parametrem spowoduje:
 - ```./configure --help``` zostaną wyświetlone informacje z AS_HELP_STRING
 - ```./configure --enable-dev``` zostanie wykonana akcja z AC_DEFINE, czyli zostanie ustawiona stała \_DEV_ o wartości 1
 
-## Co i skąd się bierze
+# Co i skąd się bierze
 
 - autoscan -> configure.scan (zmienić nazwę na configure.ac)
 - autoheader -> config.h.in

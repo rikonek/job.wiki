@@ -1,5 +1,3 @@
-# Cross kompilacja dla OpenWRT
-
 Zlokalizować binarki toolchain'a, np. ```staging_dir/toolchain-arm_cortex-a9+vfpv3_gcc-5.4.0_musl-1.1.16_eabi/bin```
 
 Ustawić zmienne:
